@@ -1,6 +1,6 @@
 # API Contacts
 
-## Architecture fonctionnelle :
+## Architecture technique :
 - NodeJS
 - Express
 - MongoDB
